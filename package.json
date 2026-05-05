@@ -1,0 +1,21 @@
+{
+  "name": "istebu-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "istebu v2 static site + Netlify functions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "netlify:dev": "netlify dev"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.37.1"
+  }
+}
