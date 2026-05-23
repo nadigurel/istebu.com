@@ -13,9 +13,9 @@
     "node": ">=18"
   },
   "dependencies": {
-    "express": "^4.21.2"
+    "express": "^4.22.2"
   },
   "devDependencies": {
-    "netlify-cli": "^17.37.1"
+    "netlify-cli": "^26.0.2"
   }
 }
